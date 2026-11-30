@@ -1,6 +1,6 @@
-# Hi, I'm (your name) 👋
+# Hi, I'm Dhruv 👋
 
-**(Your major) student · Future data analyst**
+**Finance and MIS student · Future data analyst**
 
 <!-- Mission 3: put your photo on the line below. -->
 (Your photo goes here.)
