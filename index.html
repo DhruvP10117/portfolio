@@ -1,0 +1,818 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Dhruv Patel - Business Analytics, Finance and MIS Student">
+  <title>Dhruv Patel | Portfolio</title>
+
+  <style>
+    :root {
+      --bg: #f7f8fa;
+      --surface: #ffffff;
+      --primary: #172b46;
+      --accent: #52759b;
+      --text: #263445;
+      --muted: #718096;
+      --border: #e5e9ef;
+      --tag: #edf2f7;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI",
+        Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .container {
+      width: min(1050px, 88%);
+      margin: auto;
+    }
+
+    /* Navigation */
+
+    nav {
+      background: rgba(255, 255, 255, 0.96);
+      border-bottom: 1px solid var(--border);
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+
+    .nav-content {
+      max-width: 1050px;
+      width: 88%;
+      margin: auto;
+      min-height: 68px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 20px;
+    }
+
+    .logo {
+      font-size: 19px;
+      font-weight: 750;
+      color: var(--primary);
+      letter-spacing: -0.5px;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 25px;
+      list-style: none;
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--muted);
+    }
+
+    .nav-links a:hover {
+      color: var(--accent);
+    }
+
+    /* Hero */
+
+    .hero {
+      background: var(--surface);
+      padding: 95px 0;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .hero-content {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 55px;
+    }
+
+    .hero-text {
+      flex: 1;
+    }
+
+    .eyebrow {
+      color: var(--accent);
+      font-size: 12px;
+      font-weight: 750;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      margin-bottom: 16px;
+    }
+
+    h1 {
+      color: var(--primary);
+      font-size: clamp(42px, 6vw, 65px);
+      letter-spacing: -2.5px;
+      line-height: 1.1;
+      margin-bottom: 18px;
+    }
+
+    .headline {
+      font-size: 18px;
+      color: var(--muted);
+      max-width: 550px;
+      margin-bottom: 28px;
+    }
+
+    .hero-buttons {
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 11px 22px;
+      border-radius: 6px;
+      font-size: 13px;
+      font-weight: 650;
+      transition: 0.2s;
+    }
+
+    .btn-primary {
+      background: var(--primary);
+      color: white;
+    }
+
+    .btn-primary:hover {
+      background: var(--accent);
+    }
+
+    .btn-outline {
+      border: 1px solid var(--border);
+      color: var(--primary);
+    }
+
+    .btn-outline:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+
+    .profile-photo {
+      width: 245px;
+      height: 290px;
+      object-fit: cover;
+      object-position: center;
+      border-radius: 12px;
+      border: 5px solid white;
+      box-shadow: 0 12px 35px rgba(23, 43, 70, 0.12);
+    }
+
+    /* General sections */
+
+    section {
+      padding: 75px 0;
+    }
+
+    .section-heading {
+      margin-bottom: 32px;
+    }
+
+    .section-label {
+      color: var(--accent);
+      font-size: 11px;
+      font-weight: 750;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      margin-bottom: 7px;
+    }
+
+    h2 {
+      font-size: 29px;
+      letter-spacing: -0.8px;
+      color: var(--primary);
+    }
+
+    .about-text {
+      max-width: 780px;
+      font-size: 16px;
+      color: var(--muted);
+      line-height: 1.9;
+    }
+
+    /* Cards */
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 9px;
+      padding: 25px;
+      margin-bottom: 17px;
+      transition: 0.2s;
+    }
+
+    .card:hover {
+      border-color: #c4d1df;
+      box-shadow: 0 7px 22px rgba(23, 43, 70, 0.045);
+    }
+
+    .card-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 15px;
+      margin-bottom: 5px;
+    }
+
+    h3 {
+      font-size: 18px;
+      color: var(--primary);
+      font-weight: 700;
+    }
+
+    .location {
+      color: var(--muted);
+      font-size: 12px;
+      text-align: right;
+    }
+
+    .role {
+      color: var(--accent);
+      font-size: 14px;
+      font-weight: 650;
+      margin-bottom: 12px;
+    }
+
+    .date {
+      font-size: 12px;
+      color: var(--muted);
+      white-space: nowrap;
+    }
+
+    .card ul {
+      padding-left: 19px;
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .card li {
+      padding-left: 3px;
+      margin-bottom: 6px;
+    }
+
+    .education-details {
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .education-details strong {
+      color: var(--text);
+    }
+
+    /* Skills */
+
+    .skills-wrapper {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 11px;
+    }
+
+    .skill-tag {
+      background: var(--tag);
+      color: var(--primary);
+      padding: 8px 16px;
+      border-radius: 5px;
+      font-size: 13px;
+      font-weight: 600;
+      border: 1px solid #e2e9f0;
+    }
+
+    .skill-category {
+      margin-bottom: 27px;
+    }
+
+    .skill-category h3 {
+      font-size: 14px;
+      margin-bottom: 13px;
+      color: var(--muted);
+    }
+
+    /* Projects */
+
+    .projects-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 20px;
+    }
+
+    .project-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 9px;
+      padding: 27px;
+      min-height: 170px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: 0.25s;
+    }
+
+    .project-card:hover {
+      transform: translateY(-4px);
+      border-color: var(--accent);
+      box-shadow: 0 10px 25px rgba(23, 43, 70, 0.07);
+    }
+
+    .project-number {
+      color: var(--accent);
+      font-size: 12px;
+      font-weight: 750;
+      letter-spacing: 1px;
+    }
+
+    .project-card h3 {
+      margin: 12px 0 8px;
+    }
+
+    .project-description {
+      font-size: 13px;
+      color: var(--muted);
+    }
+
+    .project-link {
+      color: var(--accent);
+      font-size: 13px;
+      font-weight: 700;
+      margin-top: 18px;
+    }
+
+    /* Contact */
+
+    .contact-section {
+      background: var(--primary);
+      color: white;
+      padding: 65px 0;
+      text-align: center;
+    }
+
+    .contact-section .section-label {
+      color: #a9c3dc;
+    }
+
+    .contact-section h2 {
+      color: white;
+      margin-bottom: 12px;
+    }
+
+    .contact-section p {
+      color: #c4d0de;
+      margin-bottom: 25px;
+    }
+
+    .linkedin-link {
+      display: inline-block;
+      border: 1px solid #a9c3dc;
+      padding: 11px 25px;
+      border-radius: 6px;
+      color: white;
+      font-weight: 650;
+      font-size: 14px;
+      transition: 0.2s;
+    }
+
+    .linkedin-link:hover {
+      background: white;
+      color: var(--primary);
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      font-size: 12px;
+      color: var(--muted);
+      background: white;
+      border-top: 1px solid var(--border);
+    }
+
+    /* Responsive */
+
+    @media (max-width: 700px) {
+      .nav-content {
+        flex-direction: column;
+        justify-content: center;
+        padding: 13px 0;
+        gap: 10px;
+      }
+
+      .nav-links {
+        gap: 15px;
+        flex-wrap: wrap;
+        justify-content: center;
+        font-size: 11px;
+      }
+
+      .hero {
+        padding: 60px 0;
+      }
+
+      .hero-content {
+        flex-direction: column-reverse;
+        text-align: center;
+        gap: 30px;
+      }
+
+      .hero-buttons {
+        justify-content: center;
+      }
+
+      .profile-photo {
+        width: 190px;
+        height: 220px;
+      }
+
+      h1 {
+        font-size: 43px;
+      }
+
+      .headline {
+        font-size: 15px;
+      }
+
+      section {
+        padding: 55px 0;
+      }
+
+      .card-top {
+        flex-direction: column;
+        gap: 2px;
+      }
+
+      .location {
+        text-align: left;
+      }
+
+      .projects-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .card {
+        padding: 20px;
+      }
+    }
+
+    @media (max-width: 380px) {
+      .nav-links {
+        gap: 10px;
+      }
+
+      h1 {
+        font-size: 36px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Navigation -->
+  <nav>
+    <div class="nav-content">
+      <a href="#" class="logo">DP.</a>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Header / Hero -->
+  <header class="hero">
+    <div class="container hero-content">
+      <div class="hero-text">
+        <p class="eyebrow">Business Analytics · Finance · Technology</p>
+        <h1>Dhruv Patel</h1>
+        <p class="headline">
+          Finance & MIS Student | Data Analytics, Financial Modeling
+          & Technology
+        </p>
+        <div class="hero-buttons">
+          <a href="#projects" class="btn btn-primary">Explore My Projects</a>
+          <a href="#contact" class="btn btn-outline">Connect With Me</a>
+        </div>
+      </div>
+
+      <img
+        class="profile-photo"
+        src="https://github.com/user-attachments/assets/c96aea7e-b105-4999-aee5-c5a04536f650"
+        alt="Dhruv Patel"
+      >
+    </div>
+  </header>
+
+  <main>
+
+    <!-- About -->
+    <section id="about">
+      <div class="container">
+        <div class="section-heading">
+          <p class="section-label">Introduction</p>
+          <h2>About Me</h2>
+        </div>
+
+        <p class="about-text">
+          I am a University of Delaware Honors College student pursuing
+          a double major in Finance and Management Information Systems,
+          with a minor in Fintech. With experience in financial analysis,
+          budgeting, business operations, and technology, I enjoy using
+          data-driven insights to solve business problems and improve
+          decision-making. I am particularly interested in the intersection
+          of finance, analytics, and technology.
+        </p>
+      </div>
+    </section>
+
+    <!-- Experience -->
+    <section id="experience">
+      <div class="container">
+        <div class="section-heading">
+          <p class="section-label">Professional Background</p>
+          <h2>Experience</h2>
+        </div>
+
+        <article class="card">
+          <div class="card-top">
+            <h3>KPMG</h3>
+            <span class="location">Philadelphia, PA</span>
+          </div>
+          <p class="role">Incoming Advisory Intern</p>
+          <p class="date">June 2027 – August 2027</p>
+          <ul>
+            <li>
+              Selected for KPMG's Advisory internship program
+              (Technology and Finance track) from a competitive applicant pool.
+            </li>
+          </ul>
+        </article>
+
+        <article class="card">
+          <div class="card-top">
+            <h3>Tropical Smoothie Cafe</h3>
+            <span class="location">South Philadelphia, PA</span>
+          </div>
+          <p class="role">Owner</p>
+          <p class="date">May 2025 – Present</p>
+          <ul>
+            <li>
+              Led end-to-end franchise development for a $700K–$1M startup
+              investment, including financing, franchise approval, and
+              coordination with lenders, franchisors, and contractors.
+            </li>
+            <li>
+              Negotiated the commercial lease and managed the build-out of a
+              2,200 sq ft location, overseeing construction timelines,
+              vendors, and corporate brand compliance.
+            </li>
+            <li>
+              Led recruiting, hiring, and training for a 25–30 person team,
+              developing staffing models, onboarding, and operational procedures.
+            </li>
+          </ul>
+        </article>
+
+        <article class="card">
+          <div class="card-top">
+            <h3>REACH Riverside</h3>
+            <span class="location">Wilmington, DE</span>
+          </div>
+          <p class="role">Finance / Accounting Intern</p>
+          <p class="date">June 2025 – May 2026</p>
+          <ul>
+            <li>
+              Organized invoices, receipts, and expense records supporting
+              $20M+ in nonprofit funding for audit and grant compliance.
+            </li>
+            <li>
+              Collaborated with the finance team to reconcile program
+              budgets and maintain QuickBooks records.
+            </li>
+            <li>
+              Built an accounting manual to standardize reporting and
+              strengthen financial controls.
+            </li>
+          </ul>
+        </article>
+
+        <article class="card">
+          <div class="card-top">
+            <h3>Community Powered Federal Credit Union</h3>
+            <span class="location">Newark, DE</span>
+          </div>
+          <p class="role">Member Service Representative</p>
+          <p class="date">December 2024 – June 2025</p>
+          <ul>
+            <li>
+              Projected the 2025 budget using five years of historical
+              financial data to forecast revenue, expenses, and profitability.
+            </li>
+            <li>
+              Assisted members with deposits, withdrawals, and cash and
+              check transactions.
+            </li>
+            <li>
+              Promoted credit union services and provided tailored
+              financial solutions to support member satisfaction and retention.
+            </li>
+          </ul>
+        </article>
+
+        <article class="card">
+          <div class="card-top">
+            <h3>Sat Kaiwal Inc III</h3>
+            <span class="location">Prince Frederick, MD</span>
+          </div>
+          <p class="role">Manager Assistant</p>
+          <p class="date">January 2024 – August 2024</p>
+          <ul>
+            <li>
+              Assisted with bi-weekly payroll for 20+ employees and
+              developed Excel models tracking weekly and monthly revenue.
+            </li>
+            <li>
+              Monitored $3M in annual revenue against budgeted targets
+              and financial projections.
+            </li>
+            <li>
+              Developed and presented data-driven strategies to executive
+              leadership to improve revenue and operational efficiency.
+            </li>
+          </ul>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- Education -->
+    <section id="education">
+      <div class="container">
+        <div class="section-heading">
+          <p class="section-label">Academic Background</p>
+          <h2>Education</h2>
+        </div>
+
+        <article class="card">
+          <div class="card-top">
+            <h3>University of Delaware Honors College</h3>
+            <span class="location">Newark, DE</span>
+          </div>
+          <p class="role">Bachelor of Science · May 2027</p>
+          <div class="education-details">
+            <p><strong>Double Major:</strong> Finance and Management Information Systems</p>
+            <p><strong>Minor:</strong> Fintech</p>
+            <p><strong>Cumulative GPA:</strong> 3.98</p>
+            <p>
+              <strong>Dean's List:</strong>
+              Fall 2024, Spring 2025, Fall 2025, Spring 2026
+            </p>
+            <p>
+              <strong>Awards:</strong>
+              Deloitte Case Competition (1st Place), Scholastic Achievement
+              Award for Finance and Management Information Systems
+            </p>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-top">
+            <h3>University of Delaware</h3>
+            <span class="location">Newark, DE</span>
+          </div>
+          <p class="role">Master of Science in Finance</p>
+          <p class="date">Expected May 2028</p>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills">
+      <div class="container">
+        <div class="section-heading">
+          <p class="section-label">Technical Expertise</p>
+          <h2>Skills & Certifications</h2>
+        </div>
+
+        <div class="skill-category">
+          <h3>Technical Skills</h3>
+          <div class="skills-wrapper">
+            <span class="skill-tag">SQL</span>
+            <span class="skill-tag">Python</span>
+            <span class="skill-tag">Tableau</span>
+            <span class="skill-tag">Advanced Excel</span>
+            <span class="skill-tag">PowerPoint</span>
+            <span class="skill-tag">Microsoft Word</span>
+            <span class="skill-tag">QuickBooks</span>
+          </div>
+        </div>
+
+        <div class="skill-category">
+          <h3>Languages</h3>
+          <div class="skills-wrapper">
+            <span class="skill-tag">English (Fluent)</span>
+            <span class="skill-tag">Gujarati (Fluent)</span>
+            <span class="skill-tag">Hindi (Proficient)</span>
+            <span class="skill-tag">Spanish (Proficient)</span>
+          </div>
+        </div>
+
+        <div class="skill-category">
+          <h3>Certifications & Programs</h3>
+          <div class="skills-wrapper">
+            <span class="skill-tag">Bloomberg Market Concepts</span>
+            <span class="skill-tag">Fundamentals of Digital Marketing</span>
+            <span class="skill-tag">McKinsey Forward Learners Program</span>
+          </div>
+        </div>
+
+        <div class="skill-category">
+          <h3>Leadership & Activities</h3>
+          <div class="skills-wrapper">
+            <span class="skill-tag">Delaware Consulting Club</span>
+            <span class="skill-tag">Community Volunteering</span>
+            <span class="skill-tag">Case Competitions</span>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects">
+      <div class="container">
+        <div class="section-heading">
+          <p class="section-label">Selected Work</p>
+          <h2>My Projects</h2>
+        </div>
+
+        <div class="projects-grid">
+
+          <a href="projects/project-1.html" class="project-card">
+            <div>
+              <span class="project-number">PROJECT 01</span>
+              <h3>My First Project</h3>
+              <p class="project-description">
+                Explore my project and its work.
+              </p>
+            </div>
+            <span class="project-link">View Project →</span>
+          </a>
+
+          <a href="projects/project-2.html" class="project-card">
+            <div>
+              <span class="project-number">PROJECT 02</span>
+              <h3>My Second Project</h3>
+            </div>
+            <span class="project-link">View Project →</span>
+          </a>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Contact -->
+  <section id="contact" class="contact-section">
+    <div class="container">
+      <p class="section-label">Get In Touch</p>
+      <h2>Let's Connect</h2>
+      <p>
+        Interested in connecting? Find me on LinkedIn.
+      </p>
+      <a
+        href="YOUR_LINKEDIN_URL"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="linkedin-link"
+      >
+        LinkedIn ↗
+      </a>
+    </div>
+  </section>
+
+  <footer>
+    © 2026 Dhruv Patel. All rights reserved.
+  </footer>
+
+</body>
+</html>
